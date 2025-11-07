@@ -1,0 +1,20 @@
+.container {
+ 
+  background-color: blueviolet;
+
+
+
+}
+
+.container h1 {
+  font-size: medium;
+
+}
+
+.container p {
+  font-size: small;
+}
+
+.container msg {
+  font-size: 25px;
+}
